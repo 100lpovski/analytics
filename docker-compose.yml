@@ -1,0 +1,9 @@
+services:
+  web-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: go_http_server
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
